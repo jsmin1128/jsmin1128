@@ -2,7 +2,7 @@
 
 M.S. student in Computer Engineering at Tech University of Korea (AI & Data Systems Lab, advisor: Prof. Jinho Lee).
 
-I work on multi-sensor fusion and 3D/4D scene understanding for autonomous driving, using camera, 4D radar, and LiDAR.
+My research interests are multi-sensor fusion (camera, 4D radar, LiDAR) and 3D/4D scene understanding with 3D Gaussian Splatting, for autonomous vehicles and mobile robots.
 
 ## Publications
 
